@@ -125,6 +125,12 @@ Human Motor Contorl, IISE and DS, SeoulTech, 2025
 
 # Scientific Contributions
 ## Conferences
+<span style="font-size: 18px; font-weight: bold;">
+      Intermittent Tunnel-Steering Models
+</span><br>
+<b>Jae-Yeop Jeong</b>, Shota Yamanaka, Jin-Woo Jeong and Wolfgang Stuerzlinger <br>
+ACM Conference on Human Factors in Computing Systems (<b>ACM CHI 2027</b> (to appear))<br>
+
 <span style="font-size: 18px; font-weight: bold;"> 
     <a href="https://dl.acm.org/doi/10.1145/3822517.3848694" target="_blank">
       Lost in the Bed: Understanding How Lying Posture and Input Modality Shape Spatial Interaction in Mixed Reality
