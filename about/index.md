@@ -18,11 +18,9 @@ comments: false
 style="margin:14px 0 28px; padding:18px 20px; background:#f8fafc; border-left:6px solid #0f766e; border-radius:8px; font-family:monospace; line-height:1.5; color:#1e293b; white-space:pre;">
 -->
 <pre>
-Human-Computer Interaction (HCI)
-│   ├── Human Information Processing
-│   ├── Empirical Human Performance Modeling
-│   ├── User Behavior Simulation
-│   └── Spatial User Interfaces
+Interactive Computing
+│   ├── Machine Perception
+│   └── Computational Interaction
 </pre>
 
 <!--
